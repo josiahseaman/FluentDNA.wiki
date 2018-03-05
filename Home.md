@@ -36,14 +36,15 @@ Result: (insert image of result)
 
 ### Multi-part FASTA file (DNA)
 
-Multi-part FASTA format includes multiple sequences in the same file. A sequence record in a FASTA format consists of a single-line description (sequence name), followed by line(s) of sequence data. The first character of the description line is a greater-than (">") symbol.
+Multi-part FASTA format includes multiple sequences in the same file. A sequence record in a FASTA format consists of a single-line description (sequence name), followed by line(s) of sequence data. The first character of the description line is a greater-than (">") symbol. Multi-part format Example:
 
-FASTA format Example:
+> `>seq0`
 
-* `>seq0`
-* `AATGCCA`
-* `>seq1`
-* `GCCCTAT`
+> `AATGCCA`
+
+> `>seq1`
+
+> `GCCCTAT`
 
 The following command generates a multi-part FASTA file visualization:
 
