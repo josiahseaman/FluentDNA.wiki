@@ -6,6 +6,8 @@ FluentDNA is a multi-platform command-line tool for generating visualizations of
 
 ## Generating visualizations
 
+After you have the software installed (insert link to installation instructions), the command line is used to generate visualizations that are accessible through a localhost web browser or a local image viewer.
+
 ### Simple FASTA file (DNA)
 
 Generating a basic visualization of a FASTA file downloaded from NCBI or another source is accomplished with the following commands:
