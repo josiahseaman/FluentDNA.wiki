@@ -13,7 +13,7 @@ Generating a basic visualization of a FASTA file downloaded from NCBI or another
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
 For example, the following data file: (insert data file link) 
-results in the following visualization: (insert viz URL for result)
+Result: (insert viz URL for result)
 
 ### Multi-part FASTA file (DNA)
 
