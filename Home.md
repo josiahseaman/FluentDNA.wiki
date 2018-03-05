@@ -67,10 +67,10 @@ Command: (insert command to generate)
 
 This generates a multi-scale image of the alignment.  There are 4 columns in this visualization:
 
-* Column 1. Genome A (gapped)
-* Column 2. Genome A (unique)
-* Column 3. Genome B (unique)
-* Column 4. Genome B (gapped)
+* Column 1. Genome A (gapped entire DNA of genome A)
+* Column 2. Genome A (unique DNA of A)
+* Column 3. Genome B (unique DNA of B)
+* Column 4. Genome B (gapped entire DNA of genome B)
 
 For example, the following data file: (insert data file link) 
 
