@@ -38,10 +38,10 @@ Command: (insert command to generate)
 
 This generates a multi-scale image of the alignment.  There are 4 columns in this visualization:
 
-Column 1. Genome A (gapped)
-Column 2. Genome A (unique)
-Column 3. Genome B (unique)
-Column 4. Genome B (gapped)
+* Column 1. Genome A (gapped)
+* Column 2. Genome A (unique)
+* Column 3. Genome B (unique)
+* Column 4. Genome B (gapped)
 
 For example, the following data file: (insert data file link) 
 Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr19/
