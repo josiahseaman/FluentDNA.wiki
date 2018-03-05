@@ -48,6 +48,12 @@ Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr1
 
 ### Multiple Sequence Alignment Families  
 
+This generates a visualization of a multiple alignment data file (from BLAST?)
+
+Command: (insert command to generate)
+
+This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.
+
 For example, the following data file: (insert data file link)
 Result: https://dnaskittle.com/ddvresults/dnadata/Fraxinus%20Homologous%20Gene%20Groups/
 
