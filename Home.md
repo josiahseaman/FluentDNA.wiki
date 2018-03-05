@@ -10,6 +10,8 @@ FluentDNA is a multi-platform command-line tool for generating visualizations of
 
 Generating a basic visualization of a FASTA file downloaded from NCBI or another source is accomplished with the following commands:
 
+(insert basic command to generate DDV style visualization)
+
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
 For example, the following data file: (insert data file link) 
