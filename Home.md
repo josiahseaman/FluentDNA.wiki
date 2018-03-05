@@ -4,9 +4,15 @@
 
 FluentDNA is a multi-platform command-line tool for generating visualizations of DNA data.   
 
+
+***
+
+
 ## Generating visualizations
 
 After you have the software installed (insert link to installation instructions), the command line is used to generate visualizations that are accessible through a localhost web browser or a local image viewer.
+
+***
 
 ### Simple FASTA file (DNA)
 
@@ -17,7 +23,10 @@ Command: (insert basic command to generate DDV style visualization)
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
 For example, the following data file: (insert data file link) 
+
 Result: (insert viz URL for result)
+
+***
 
 ### Multi-part FASTA file (DNA)
 
@@ -28,7 +37,10 @@ Command: (insert command to generate multi-part FASTA file visualization)
 This generates a multi-scale image of the multi-part FASTA file, sorted/labeled with contig numbers.
 
 For example, the following data file: (insert data file link)
+
 Result: https://dnaskittle.com/ddvresults/dnadata/Ash%20Tree%20Genome%20-%20BATG-0_5/
+
+***
 
 ### Alignment of two Genomes
 
@@ -44,7 +56,10 @@ This generates a multi-scale image of the alignment.  There are 4 columns in thi
 * Column 4. Genome B (gapped)
 
 For example, the following data file: (insert data file link) 
+
 Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr19/
+
+***
 
 ### Multiple Sequence Alignment Families  
 
@@ -55,6 +70,7 @@ Command: (insert command to generate)
 This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.
 
 For example, the following data file: (insert data file link)
+
 Result: https://dnaskittle.com/ddvresults/dnadata/Fraxinus%20Homologous%20Gene%20Groups/
 
 
