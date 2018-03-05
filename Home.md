@@ -36,11 +36,19 @@ Result: (insert image of result)
 
 ### Multi-part FASTA file (DNA)
 
+Multi-part FASTA format includes multiple sequences in the same file. For example:
+
+>SEQUENCE_1
+TGCATGCATGCATGCA
+>SEQUENCE_2
+ATGCATGCATGC
+
 This generates a multi-part FASTA file visualization:
 
 Command: (insert command to generate multi-part FASTA file visualization)
 
-This generates a multi-scale image of the multi-part FASTA file, sorted/labeled with contig numbers.
+This generates a multi-scale image of the multi-part FASTA file.
+
 
 For example, the following data file: (insert data file link)
 
