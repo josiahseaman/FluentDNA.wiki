@@ -40,11 +40,10 @@ Multi-part FASTA format includes multiple sequences in the same file. A sequence
 
 FASTA format Example:
 
-`>seq0`
-`AATGCCA`
-
-`>seq1`
-`GCCCTAT`
+* `>seq0`
+* `AATGCCA`
+* `>seq1`
+* `GCCCTAT`
 
 The following command generates a multi-part FASTA file visualization:
 
