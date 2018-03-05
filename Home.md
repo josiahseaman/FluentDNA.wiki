@@ -12,7 +12,7 @@ After you have the software installed (insert link to installation instructions)
 
 Generating a basic visualization of a FASTA file downloaded from NCBI or another source is accomplished with the following commands:
 
-(insert basic command to generate DDV style visualization)
+Command: (insert basic command to generate DDV style visualization)
 
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
@@ -21,10 +21,27 @@ Result: (insert viz URL for result)
 
 ### Multi-part FASTA file (DNA)
 
+This generates a multi-part FASTA file visualization:
+
+Command: (insert command to generate multi-part FASTA file visualization)
+
+This generates a multi-scale image of the multi-part FASTA file, sorted/labeled with contig numbers.
+
 For example, the following data file: (insert data file link)
 Result: https://dnaskittle.com/ddvresults/dnadata/Ash%20Tree%20Genome%20-%20BATG-0_5/
 
 ### Alignment of two Genomes
+
+This generates an alignment visualiazation of two genomes (A and B):
+
+Command: (insert command to generate)
+
+This generates a multi-scale image of the alignment.  There are 4 columns in this visualization:
+
+Column 1. Genome A (gapped)
+Column 2. Genome A (unique)
+Column 3. Genome B (unique)
+Column 4. Genome B (gapped)
 
 For example, the following data file: (insert data file link) 
 Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr19/
