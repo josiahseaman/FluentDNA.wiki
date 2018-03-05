@@ -26,6 +26,12 @@ For example, the following data file: (insert data file link)
 
 Result: (insert viz URL for result)
 
+It is also possible to generate an image file only that can be accessed with an image viewer.  
+
+Command: (insert basic command to generate image-only for a FASTA file) 
+
+Result: (insert image of result)
+
 ***
 
 ### Multi-part FASTA file (DNA)
