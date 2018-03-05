@@ -2,8 +2,32 @@
 
 ## Introduction
 
-FluentDNA is a multi-platform command-line tool for generating visualizations of DNA data.
+FluentDNA is a multi-platform command-line tool for generating visualizations of DNA data.   
 
-##
+## Generating visualizations
+
+### Simple FASTA file (DNA)
+
+Generating a basic visualization of a FASTA file downloaded from NCBI or another source is accomplished with the following commands:
+
+This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
+
+For example, the following data file: (insert data file link) 
+results in the following visualization: (insert viz URL for result)
+
+### Multi-part FASTA file (DNA)
+
+For example, the following data file: (insert data file link)
+Result: https://dnaskittle.com/ddvresults/dnadata/Ash%20Tree%20Genome%20-%20BATG-0_5/
+
+### Alignment of two Genomes
+
+For example, the following data file: (insert data file link) 
+Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr19/
+
+### Multiple Sequence Alignment Families  
+
+For example, the following data file: (insert data file link)
+Result: https://dnaskittle.com/ddvresults/dnadata/Fraxinus%20Homologous%20Gene%20Groups/
 
 
