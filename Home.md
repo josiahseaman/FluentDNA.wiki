@@ -18,33 +18,32 @@ After you have the software installed (insert link to installation instructions)
 
 Generating a basic visualization of a FASTA file downloaded from NCBI or another source is accomplished with the following commands:
 
-Command: (insert basic command to generate DDV style visualization)
+Command: `fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple"`
 
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
-For example, the following data file: (insert data file link) 
+For example, the data file in `<site-libs>/DDV/DDV/example_data/example_data/hg38_chr19_sample.fa` 
 
-Result: (insert viz URL for result)
+Result: [Hg38 chr19 sample](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/)
 
-It is also possible to generate an image file only that can be accessed with an image viewer.  
+It is also possible to generate an image file only that can be accessed with an image viewer using `--no_webpage`.  
 
-Command: (insert basic command to generate image-only for a FASTA file) 
+Command: `fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple" --no_webpage`
 
-Result: (insert image of result)
+Result:
+![Example FluentDNA output of Human Chr19 2MBp](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/Test%20Simple.png)
 
 ***
 
 ### Multi-part FASTA file (DNA)
 
 Multi-part FASTA format includes multiple sequences in the same file. A sequence record in a FASTA format consists of a single-line description (sequence name), followed by line(s) of sequence data. The first character of the description line is a greater-than (">") symbol. Multi-part format Example:
-
-> `>seq0`
-
-> `AATGCCA`
-
-> `>seq1`
-
-> `GCCCTAT`
+```
+>seq0
+AATGCCA
+>seq1
+GCCCTAT
+```
 
 The following command generates a multi-part FASTA file visualization:
 
