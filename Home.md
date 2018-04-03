@@ -47,9 +47,9 @@ GCCCTAT
 
 The following command generates a multi-part FASTA file visualization:
 
-For example, the following data file: `"<site-packages>/DDV/example_data/example_data/Human selenoproteins.fa"`
-**Command: **`fluentdna.py --fasta="example_data/Human selenoproteins.fa"`
-**Result:** [Human Selenoproteins](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/)
+For example, the following data file: `"<site-packages>/DDV/example_data/Human selenoproteins.fa"`  
+**Command:** `fluentdna.py --fasta="example_data/Human selenoproteins.fa"`  
+**Result:** [Human Selenoproteins](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/)  
 
 ![](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/Human%20selenoproteins.png)
 
@@ -88,14 +88,15 @@ Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr1
 
 ### Multiple Sequence Alignment Families  
 
-This generates a visualization of a multiple alignment data file (from BLAST?)
+To visualize a multiple sequence alignment you need to use the `--layout=alignment` option to tell FluentDNA to treat each entry in a multipart fasta file as being one row of an alignment.  To show many MSAs at once, just point `--fasta=` to a folder instead of a file.
 
-Command: (insert command to generate)
+**Command:** `--layout=alignment --fasta="example_data\alignments" --outname="Example 7 Gene Families from Fraxinus"`  
 
-This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.
+This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.  For a smoother layout use `--sort_contigs` which will sort them by row count (copy number).
 
-For example, the following data file: (insert data file link)
+**Result:** 
+![](https://raw.githubusercontent.com/josiahseaman/FluentDNA/python-master/DDV/example_data/Example%207%20Gene%20Families%20from%20Fraxinus.png)
 
-Result: https://dnaskittle.com/ddvresults/dnadata/Fraxinus%20Homologous%20Gene%20Groups/
+This layout allows users to check thousands of MSAs.  Here we used FluentDNA to quality check the merging software for 2,961 putative gene families: [Fraxinus Homologous Gene Groups](https://dnaskittle.com/ddvresults/dnadata/Fraxinus%20Homologous%20Gene%20Groups/)
 
 
