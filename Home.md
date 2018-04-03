@@ -71,6 +71,11 @@ By specifying `--ref_annotation=` you can include a gene annotation to be render
 
 **Command:** `--fasta="example_data/gnetum_sample.fa" --ref_annotation="example_data/Gnetum_sample_genes.gff"`
 
+**Input Data Example:** 
+* GFF File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/Gnetum_sample_genes.gff
+* FA file: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/gnetum_sample.fa
+
+
 **Result:** [Gnetum montanum Annotation](https://dnaskittle.com/ddvresults/dnadata/Gnetum%20montanum%20Annotation%20-%20blue%20gene%20-%20yellow%20exon%20-%20green%20CDS/)
 ![Gnetum montanum Annotation](https://github.com/josiahseaman/FluentDNA/raw/python-master/DDV/example_data/Gnetum%20montanum%20Annotation%20-%20blue%20gene%20-%20yellow%20exon%20-%20green%20CDS.png)
 
