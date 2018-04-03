@@ -25,13 +25,12 @@ This generates an image pyramid with the standard legend (insert image of legend
 For example, the data file in `<site-packages>/DDV/example_data/example_data/hg38_chr19_sample.fa` 
 
 **Result:** [Hg38 chr19 sample](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/)
+![Example FluentDNA output of Human Chr19 2MBp](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/Test%20Simple.png)
 
 It is also possible to generate an image file only that can be accessed with an image viewer using `--no_webpage`.  
 
-**Command: **`fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple" --no_webpage`
+**Command:** `fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple" --no_webpage`
 
-**Result:**
-![Example FluentDNA output of Human Chr19 2MBp](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/Test%20Simple.png)
 
 ***
 
@@ -57,6 +56,7 @@ This generates a multi-scale image of the multi-part FASTA file.  Note that if y
 
 Using this simple command, FluentDNA can visualize an entire draft genome at once.  
 **Result:** [Ash Tree Genome (_Fraxinus excelsior_)](https://dnaskittle.com/ddvresults/dnadata/Ash%20Tree%20Genome%20-%20BATG-0_5/)
+![Fraxinus excelsior genome](https://github.com/josiahseaman/FluentDNA/raw/python-master/DDV/example_data/British%20Ash%20Tree%20Genome.png)
 
 Additional options - see also:
 - `--outname`
@@ -64,6 +64,31 @@ Additional options - see also:
 - `--no_titles`
 - `--natural_colors`
 - `--base_width`
+
+*** 
+### Annotated Genomes
+By specifying `--ref_annotation=` you can include a gene annotation to be rendered alongside your sequence.  This is currently setup to show gene introns and exons.  But the features rendered and colors used can be changed in `DDV/Annotations.py`
+
+**Command:** `--fasta="example_data/gnetum_sample.fa" --ref_annotation="example_data/Gnetum_sample_genes.gff"`
+
+**Result:** [Gnetum montanum Annotation](https://dnaskittle.com/ddvresults/dnadata/Gnetum%20montanum%20Annotation%20-%20blue%20gene%20-%20yellow%20exon%20-%20green%20CDS/)
+![Gnetum montanum Annotation](https://github.com/josiahseaman/FluentDNA/raw/python-master/DDV/example_data/Gnetum%20montanum%20Annotation%20-%20blue%20gene%20-%20yellow%20exon%20-%20green%20CDS.png)
+
+
+***
+
+### Multiple Sequence Alignment Families  
+
+To visualize a multiple sequence alignment you need to use the `--layout=alignment` option to tell FluentDNA to treat each entry in a multipart fasta file as being one row of an alignment.  To show many MSAs at once, just point `--fasta=` to a folder instead of a file.
+
+**Command:** `--layout=alignment --fasta="example_data\alignments" --outname="Example 7 Gene Families from Fraxinus"`  
+
+This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.  For a smoother layout use `--sort_contigs` which will sort them by row count (copy number).
+
+**Result:** [Example 7 Gene Families from Fraxinus](https://dnaskittle.com/ddvresults/dnadata/Example%207%20Gene%20Families%20from%20Fraxinus/)
+![](https://raw.githubusercontent.com/josiahseaman/FluentDNA/python-master/DDV/example_data/Example%207%20Gene%20Families%20from%20Fraxinus.png)
+
+This layout allows users to check thousands of MSAs.  Here we used FluentDNA to quality check the merging software for 2,961 putative gene families: [Fraxinus Homologous Gene Groups](https://dnaskittle.com/ddvresults/dnadata/Fraxinus%20Homologous%20Gene%20Groups/)
 
 ***
 
@@ -85,18 +110,5 @@ For example, the following data file: (insert data file link)
 Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr19/
 
 ***
-
-### Multiple Sequence Alignment Families  
-
-To visualize a multiple sequence alignment you need to use the `--layout=alignment` option to tell FluentDNA to treat each entry in a multipart fasta file as being one row of an alignment.  To show many MSAs at once, just point `--fasta=` to a folder instead of a file.
-
-**Command:** `--layout=alignment --fasta="example_data\alignments" --outname="Example 7 Gene Families from Fraxinus"`  
-
-This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.  For a smoother layout use `--sort_contigs` which will sort them by row count (copy number).
-
-**Result:** 
-![](https://raw.githubusercontent.com/josiahseaman/FluentDNA/python-master/DDV/example_data/Example%207%20Gene%20Families%20from%20Fraxinus.png)
-
-This layout allows users to check thousands of MSAs.  Here we used FluentDNA to quality check the merging software for 2,961 putative gene families: [Fraxinus Homologous Gene Groups](https://dnaskittle.com/ddvresults/dnadata/Fraxinus%20Homologous%20Gene%20Groups/)
 
 
