@@ -10,7 +10,7 @@ FluentDNA is a multi-platform command-line tool for generating visualizations of
 
 ## Generating visualizations
 
-After you have the software installed (insert link to installation instructions), the command line is used to generate visualizations that are accessible through a localhost web browser or a local image viewer.
+After you have the software installed (insert link to installation instructions), the command line is used to generate visualizations that are accessible through a localhost web browser or a local image viewer.  First, launch the FluentDNA server using `fluentdna.py --runserver`  This will make all your results available at [http://127.0.0.1:8000](http://127.0.0.1:8000)
 
 ***
 
@@ -18,19 +18,19 @@ After you have the software installed (insert link to installation instructions)
 
 Generating a basic visualization of a FASTA file downloaded from NCBI or another source is accomplished with the following commands:
 
-Command: `fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple"`
+**Command:** `fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple"`
 
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
-For example, the data file in `<site-libs>/DDV/DDV/example_data/example_data/hg38_chr19_sample.fa` 
+For example, the data file in `<site-packages>/DDV/example_data/example_data/hg38_chr19_sample.fa` 
 
-Result: [Hg38 chr19 sample](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/)
+**Result:** [Hg38 chr19 sample](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/)
 
 It is also possible to generate an image file only that can be accessed with an image viewer using `--no_webpage`.  
 
-Command: `fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple" --no_webpage`
+**Command: **`fluentdna.py --fasta="example_data/hg38_chr19_sample.fa" --outname="Test Simple" --no_webpage`
 
-Result:
+**Result:**
 ![Example FluentDNA output of Human Chr19 2MBp](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/Test%20Simple.png)
 
 ***
@@ -47,20 +47,29 @@ GCCCTAT
 
 The following command generates a multi-part FASTA file visualization:
 
-Command: (insert command to generate multi-part FASTA file visualization)
+For example, the following data file: `"<site-packages>/DDV/example_data/example_data/Human selenoproteins.fa"`
+**Command: **`fluentdna.py --fasta="example_data/Human selenoproteins.fa"`
+**Result:** [Human Selenoproteins](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/)
 
-This generates a multi-scale image of the multi-part FASTA file.
+![](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/Human%20selenoproteins.png)
 
+This generates a multi-scale image of the multi-part FASTA file.  Note that if you don't specify `--outname=` it will default to the name of the FASTA file.
 
-For example, the following data file: (insert data file link)
+Using this simple command, FluentDNA can visualize an entire draft genome at once.  
+**Result:** [Ash Tree Genome (_Fraxinus excelsior_)](https://dnaskittle.com/ddvresults/dnadata/Ash%20Tree%20Genome%20-%20BATG-0_5/)
 
-Result: https://dnaskittle.com/ddvresults/dnadata/Ash%20Tree%20Genome%20-%20BATG-0_5/
+Additional options - see also:
+- `--outname`
+- `--sort_contigs`
+- `--no_titles`
+- `--natural_colors`
+- `--base_width`
 
 ***
 
 ### Alignment of two Genomes
 
-This generates an alignment visualiazation of two genomes (A and B):
+This generates an alignment visualization of two genomes (A and B):
 
 Command: (insert command to generate)
 
