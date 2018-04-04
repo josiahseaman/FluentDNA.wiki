@@ -48,7 +48,7 @@ GCCCTAT
 The following command generates a multi-part FASTA file visualization:
 
 **Input Data Example:** 
-* FA File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/Human selenoproteins.fa
+* FA File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/Human%20selenoproteins.fa
 
 **Command:** `fluentdna.py --fasta="example_data/Human selenoproteins.fa"`  
 **Result:** [Human Selenoproteins](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/)  
