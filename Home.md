@@ -3,7 +3,11 @@
 ## Table of Contents  
 * [Introduction](#introduction)  
 * [Generating Visualizations](#generating-visualizations) 
-
+** Simple FASTA file (DNA)
+** Multi-part FASTA file (DNA)
+** Annotated Genomes
+** Multiple Sequence Alignment Families
+** Alignment of two Genomes
 
 ## Introduction
 
