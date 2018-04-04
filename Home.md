@@ -22,7 +22,8 @@ Generating a basic visualization of a FASTA file downloaded from NCBI or another
 
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
-For example, the data file in `https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/example_data/hg38_chr19_sample.fa` 
+**Input Data Example:** 
+* FA File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/example_data/hg38_chr19_sample.fa 
 
 **Result:** [Hg38 chr19 sample](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/)
 ![Example FluentDNA output of Human Chr19 2MBp](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/Test%20Simple.png)
@@ -46,7 +47,9 @@ GCCCTAT
 
 The following command generates a multi-part FASTA file visualization:
 
-For example, the following data file: `"https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/Human selenoproteins.fa"`  
+**Input Data Example:** 
+* FA File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/Human selenoproteins.fa
+
 **Command:** `fluentdna.py --fasta="example_data/Human selenoproteins.fa"`  
 **Result:** [Human Selenoproteins](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/)  
 
