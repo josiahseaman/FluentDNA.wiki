@@ -22,7 +22,7 @@ Generating a basic visualization of a FASTA file downloaded from NCBI or another
 
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
-For example, the data file in `<site-packages>/DDV/example_data/example_data/hg38_chr19_sample.fa` 
+For example, the data file in `https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/example_data/hg38_chr19_sample.fa` 
 
 **Result:** [Hg38 chr19 sample](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/)
 ![Example FluentDNA output of Human Chr19 2MBp](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/Test%20Simple.png)
@@ -46,7 +46,7 @@ GCCCTAT
 
 The following command generates a multi-part FASTA file visualization:
 
-For example, the following data file: `"<site-packages>/DDV/example_data/Human selenoproteins.fa"`  
+For example, the following data file: `"https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/Human selenoproteins.fa"`  
 **Command:** `fluentdna.py --fasta="example_data/Human selenoproteins.fa"`  
 **Result:** [Human Selenoproteins](https://dnaskittle.com/ddvresults/dnadata/Human%20selenoproteins/)  
 
@@ -69,7 +69,7 @@ Additional options - see also:
 ### Annotated Genomes
 By specifying `--ref_annotation=` you can include a gene annotation to be rendered alongside your sequence.  This is currently setup to show gene introns and exons.  But the features rendered and colors used can be changed in `DDV/Annotations.py`
 
-**Command:** `--fasta="example_data/gnetum_sample.fa" --ref_annotation="example_data/Gnetum_sample_genes.gff"`
+**Command:** `fluentdna.py --fasta="example_data/gnetum_sample.fa" --ref_annotation="example_data/Gnetum_sample_genes.gff"`
 
 **Input Data Example:** 
 * GFF File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/Gnetum_sample_genes.gff
@@ -86,7 +86,7 @@ By specifying `--ref_annotation=` you can include a gene annotation to be render
 
 To visualize a multiple sequence alignment you need to use the `--layout=alignment` option to tell FluentDNA to treat each entry in a multipart fasta file as being one row of an alignment.  To show many MSAs at once, just point `--fasta=` to a folder instead of a file.
 
-**Command:** `--layout=alignment --fasta="example_data\alignments" --outname="Example 7 Gene Families from Fraxinus"`  
+**Command:** `fluentdna.py --layout=alignment --fasta="example_data\alignments" --outname="Example 7 Gene Families from Fraxinus"`  
 
 This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.  For a smoother layout use `--sort_contigs` which will sort them by row count (copy number).
 
