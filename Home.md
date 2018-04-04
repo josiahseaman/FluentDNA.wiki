@@ -1,5 +1,10 @@
 # FluentDNA User Documentation
 
+## Table of Contents  
+* [Introduction](#introduction)  
+* [Generating Visualizations](#generating-visualizations) 
+
+
 ## Introduction
 
 FluentDNA is a multi-platform command-line tool for generating visualizations of DNA data.   
