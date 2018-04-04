@@ -23,7 +23,7 @@ Generating a basic visualization of a FASTA file downloaded from NCBI or another
 This generates an image pyramid with the standard legend (insert image of legend) and nucleotide number display.
 
 **Input Data Example:** 
-* FA File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/example_data/hg38_chr19_sample.fa 
+* FA File: https://github.com/josiahseaman/FluentDNA/blob/python-master/DDV/example_data/hg38_chr19_sample.fa 
 
 **Result:** [Hg38 chr19 sample](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/)
 ![Example FluentDNA output of Human Chr19 2MBp](https://dnaskittle.com/ddvresults/dnadata/Test%20Simple/Test%20Simple.png)
