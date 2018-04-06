@@ -19,7 +19,7 @@ FluentDNA is a multi-platform command-line tool for generating visualizations of
 
 ## Generating visualizations
 
-After you have the software installed (insert link to installation instructions), the command line is used to generate visualizations that are accessible through a localhost web browser or a local image viewer.  First, launch the FluentDNA server using `fluentdna.py --runserver`  This will make all your results available at [http://127.0.0.1:8000](http://127.0.0.1:8000)
+After you have the software installed (see: [installation instructions](https://github.com/josiahseaman/FluentDNA/blob/python-master/README.md)), the command line is used to generate visualizations that are accessible through a localhost web browser or a local image viewer.  First, launch the FluentDNA server using `fluentdna.py --runserver`  This will make all your results available at [http://127.0.0.1:8000](http://127.0.0.1:8000)
 
 ***
 
