@@ -91,6 +91,7 @@ By specifying `--ref_annotation=` you can include a gene annotation to be render
 **Result:** [Gnetum montanum Annotation](https://dnaskittle.com/ddvresults/dnadata/Gnetum%20montanum%20Annotation%20-%20blue%20gene%20-%20yellow%20exon%20-%20green%20CDS/)
 ![Gnetum montanum Annotation](https://github.com/josiahseaman/FluentDNA/raw/python-master/DDV/example_data/Gnetum%20montanum%20Annotation%20-%20blue%20gene%20-%20yellow%20exon%20-%20green%20CDS.png)
 
+You can download the full _Gnetum montanum_ files from [Data Dryad](https://datadryad.org//resource/doi:10.5061/dryad.0vm37).
 
 ***
 
@@ -114,9 +115,14 @@ This layout allows users to check thousands of MSAs.  Here we used FluentDNA to 
 
 ### Alignment of two Genomes
 
-This generates an alignment visualization of two genomes (A and B):
+This generates an alignment visualization of two genomes (A and B).  Since this is a whole genome alignment the files are very large and not included in the FluentDNA installation.  Download each of these files and unzip them into a local folder called `data/`.
 
-Command: (insert command to generate)
+#### Download Links
+[Human Genome](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz)
+[Alignment Chain File](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/liftOver/hg38ToPanTro5.over.chain.gz)
+[Chimpanzee Genome](http://hgdownload.cse.ucsc.edu/goldenPath/panTro5/bigZips/panTro5.fa.gz)
+
+**Command:** `fluentdna.py --fasta=data/hg38.fa --chainfile=data/hg38ToPanTro5.over.chain --extrafastas data/panTro5.fa --chromosomes chr19 --outname="Human vs Chimpanzee"`
 
 This generates a multi-scale image of the alignment.  There are 4 columns in this visualization:
 
@@ -125,9 +131,10 @@ This generates a multi-scale image of the alignment.  There are 4 columns in thi
 * Column 3. Genome B (unique DNA of B)
 * Column 4. Genome B (gapped entire DNA of genome B)
 
-For example, the following data file: (insert data file link) 
+**Result:** [Human vs Chimpanzee_chr19 (natural colors)](https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr19/)
+![Rows of sequence side by side Human and chimp.  Gaps where they have unique sequence.](https://github.com/josiahseaman/FluentDNA/raw/python-master/DDV/example_data/Human%20vs%20Chimpanzee_chr19.png)
 
-Result: https://dnaskittle.com/ddvresults/dnadata/Parallel_hg38_and_panTro5_chr19/
+**Note:** Whole genome alignment visualizations can be processed in batches, one visualization per chromosome.  Simply specify each of the reference chromosomes that you would like to generate.  `--outname` will be used as a prefix for the name of the folder and the visualization. For example, the above command generates a folder called "Human vs Chimpanzee_chr19".
 
 ***
 
