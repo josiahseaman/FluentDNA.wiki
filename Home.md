@@ -102,6 +102,8 @@ To visualize a multiple sequence alignment you need to use the `--layout=alignme
 **Input Data Example:** 
 * Folder with FA files: https://github.com/josiahseaman/FluentDNA/tree/python-master/DDV/example_data/alignments
 
+**Important Note!** Make sure there are no other files in your folder besides sequence files.  If FluentDNA decides on an unreasonably long "max width" it is because it picked up a non-sequence file in the folder.
+
 Each fasta file represents one aligned protein family.  The input fasta file should already be aligned with another program.  Each protein is represented by one entry in the fasta file with `-` inserted for gap characters like this:
 ```
 >GeneA_in_species1
