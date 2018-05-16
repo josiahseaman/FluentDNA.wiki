@@ -102,6 +102,14 @@ To visualize a multiple sequence alignment you need to use the `--layout=alignme
 **Input Data Example:** 
 * Folder with FA files: https://github.com/josiahseaman/FluentDNA/tree/python-master/DDV/example_data/alignments
 
+Each fasta file represents one aligned protein family.  The input fasta file should already be aligned with another program.  Each protein is represented by one entry in the fasta file with `-` inserted for gap characters like this:
+```
+>GeneA_in_species1
+ACTCA--ACGATC------GGGT
+>GeneA_in_species2
+ACTCAAAACGATCTCTCTAGGGT
+```
+
 **Command:** `fluentdna.py --layout=alignment --fasta="example_data\alignments" --outname="Example 7 Gene Families from Fraxinus"`  
 
 This generates a multi-scale image of the multiple alignment.  The multiple alignment results are sorted by gene name.  For a smoother layout use `--sort_contigs` which will sort them by row count (copy number).
